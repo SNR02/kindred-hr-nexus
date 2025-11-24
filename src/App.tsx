@@ -23,6 +23,10 @@ import EmployeeLeaves from "./pages/employee/Leaves";
 import EmployeeHolidays from "./pages/employee/Holidays";
 import EmployeePayroll from "./pages/employee/Payroll";
 import EmployeeProfile from "./pages/employee/Profile";
+import ApplicantDashboard from "./pages/applicant/Dashboard";
+import AllJobs from "./pages/applicant/AllJobs";
+import AppliedJobs from "./pages/applicant/AppliedJobs";
+import ApplicantProfile from "./pages/applicant/Profile";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -54,6 +58,10 @@ const App = () => (
           <Route path="/employee/holidays" element={<EmployeeHolidays />} />
           <Route path="/employee/payroll" element={<EmployeePayroll />} />
           <Route path="/employee/profile" element={<EmployeeProfile />} />
+          <Route path="/applicant/dashboard" element={<ApplicantDashboard />} />
+          <Route path="/applicant/jobs" element={<AllJobs />} />
+          <Route path="/applicant/applications" element={<AppliedJobs />} />
+          <Route path="/applicant/profile" element={<ApplicantProfile />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
